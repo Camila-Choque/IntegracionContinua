@@ -623,7 +623,7 @@
                             </platforms>
                         </from>
                         <to>
-                            <image>camilachoque/IntegracionContinua:latest</image>
+                            <image>camilachoque/integracioncontinua:latest</image>
                             <tags>
                                 <tag>${project.version}</tag>
                                 <tag>latest</tag>
